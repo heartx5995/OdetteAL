@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#101a27">
+    <meta name="description" content="Track your Asphalt Legends Credits, Tokens, and savings goals.">
+    <title>ODETTE - Financial Tracker for Asphalt Legends</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="app-frame">
+        <div class="status-bar" aria-label="Android status bar">
+            <span>9:41</span>
+            <div class="status-icons" aria-hidden="true">
+                <svg viewBox="0 0 18 14"><path d="M1 5.2a12 12 0 0 1 16 0M4 8.2a7.5 7.5 0 0 1 10 0M7 11.2a3 3 0 0 1 4 0"/><circle cx="9" cy="13" r=".7" class="fill"/></svg>
+                <svg viewBox="0 0 18 14"><path d="M1 4.5h2v8H1zM5 2.5h2v10H5zM9 6h2v6.5H9zM13 1h2v11.5h-2z"/></svg>
+                <svg viewBox="0 0 20 14"><rect x="1" y="2.5" width="15" height="9" rx="2"/><path d="M18 5v4"/><rect x="3" y="4.5" width="10" height="5" rx="1" class="fill"/></svg>
+            </div>
+        </div>
+
+        <div class="app-content">
+            <header class="topbar">
+                <div class="brand-lockup" aria-label="ODETTE by heartx5995">
+                    <span class="brand-symbol" aria-hidden="true">O</span>
+                    <span class="brand-copy">
+                        <span class="brand-name">ODETTE</span>
+                        <span class="brand-subtitle">by heartx5995</span>
+                    </span>
+                </div>
+                <span class="season-pill"><i></i>SEASON 09</span>
+            </header>
+
+            <main>
+                <section class="dashboard" aria-labelledby="dashboard-title">
+                    <div class="dashboard-heading">
+                        <p class="eyebrow" id="date-label">YOUR GARAGE • MONDAY, NOV 30</p>
+                        <h1 id="dashboard-title">Your next <span>upgrade.</span></h1>
+                        <p class="intro-copy">A clear view of your currencies and the goal ahead.</p>
+                    </div>
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">YOUR BALANCES</p>
+                            <h2>Garage wallet</h2>
+                        </div>
+                        <span class="live-label"><i></i> TRACKED</span>
+                    </div>
+
+                    <div class="currency-grid">
+                        <article class="currency-card credits-card" aria-labelledby="credits-title">
+                            <div class="currency-card-heading">
+                                <span class="currency-icon">
+                                    <img src="design/images/game%20assets/Credits_small_a9.png" alt="">
+                                </span>
+                                <span class="currency-trend"><span aria-hidden="true">↗</span> +85K</span>
+                            </div>
+                            <p class="currency-label" id="credits-title">CREDITS</p>
+                            <p class="currency-balance">1,284,500</p>
+                            <div class="currency-target">
+                                <span>Car fund</span>
+                                <span>71% <i>of 1.8M</i></span>
+                            </div>
+                            <div class="progress-track" role="img" aria-label="Credits savings goal: 71 percent">
+                                <span class="credits-progress"></span>
+                            </div>
+                        </article>
+
+                        <article class="currency-card tokens-card" aria-labelledby="tokens-title">
+                            <div class="currency-card-heading">
+                                <span class="currency-icon">
+                                    <img src="design/images/game%20assets/Tokens_small_a9.png" alt="">
+                                </span>
+                                <span class="currency-trend"><span aria-hidden="true">↗</span> +125</span>
+                            </div>
+                            <p class="currency-label" id="tokens-title">TOKENS</p>
+                            <p class="currency-balance">2,460</p>
+                            <div class="currency-target">
+                                <span>Token stash</span>
+                                <span>82% <i>of 3,000</i></span>
+                            </div>
+                            <div class="progress-track" role="img" aria-label="Tokens savings goal: 82 percent">
+                                <span class="tokens-progress"></span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <article class="goal-card">
+                        <div class="goal-card-top">
+                            <div>
+                                <p class="eyebrow">PRIORITY SAVINGS GOAL</p>
+                                <h2>Next car fund</h2>
+                            </div>
+                            <span class="goal-icon" aria-hidden="true">
+                                <svg viewBox="0 0 32 32"><path d="m6 18 2-6a3 3 0 0 1 2.8-2h10.4a3 3 0 0 1 2.8 2l2 6v7h-3v-3H9v3H6v-7Z"/><path d="M8 18h16M11 14h10"/><circle cx="11" cy="20" r="1"/><circle cx="21" cy="20" r="1"/></svg>
+                            </span>
+                        </div>
+                        <p class="goal-description">Keep stacking Credits for your next garage addition.</p>
+                        <div class="goal-progress-copy">
+                            <span><strong>1,284,500</strong> <i>saved</i></span>
+                            <span><strong>71%</strong></span>
+                        </div>
+                        <div class="goal-progress-track" role="img" aria-label="Next car fund: 1,284,500 of 1,800,000 Credits saved">
+                            <span></span>
+                        </div>
+                        <div class="goal-footer">
+                            <span><img src="design/images/game%20assets/Credits_small_a9.png" alt=""> 1,800,000 target</span>
+                            <span>515,500 to go</span>
+                        </div>
+                    </article>
+
+                    <section class="activity-section" aria-labelledby="activity-title">
+                        <div class="section-heading activity-heading">
+                            <div>
+                                <p class="eyebrow">LATEST MOVES</p>
+                                <h2 id="activity-title">Recent activity</h2>
+                            </div>
+                            <span class="activity-period">THIS WEEK</span>
+                        </div>
+                        <div class="activity-list">
+                            <article class="activity-row">
+                                <span class="activity-icon credits-activity">
+                                    <img src="design/images/game%20assets/Credits_small_a9.png" alt="">
+                                </span>
+                                <span class="activity-detail">
+                                    <strong>Daily event reward</strong>
+                                    <small>Today <i>•</i> 10:42 AM</small>
+                                </span>
+                                <span class="activity-amount positive">+85,000<small>Credits</small></span>
+                            </article>
+                            <article class="activity-row">
+                                <span class="activity-icon tokens-activity">
+                                    <img src="design/images/game%20assets/Tokens_small_a9.png" alt="">
+                                </span>
+                                <span class="activity-detail">
+                                    <strong>Season milestone</strong>
+                                    <small>Yesterday <i>•</i> 6:18 PM</small>
+                                </span>
+                                <span class="activity-amount positive">+125<small>Tokens</small></span>
+                            </article>
+                            <article class="activity-row">
+                                <span class="activity-icon credits-activity">
+                                    <img src="design/images/game%20assets/Credits_small_a9.png" alt="">
+                                </span>
+                                <span class="activity-detail">
+                                    <strong>Car upgrade</strong>
+                                    <small>Nov 27 <i>•</i> 2:05 PM</small>
+                                </span>
+                                <span class="activity-amount negative">−32,000<small>Credits</small></span>
+                            </article>
+                        </div>
+                    </section>
+                    <p class="footnote">Sample balances · Not connected to your game account</p>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
